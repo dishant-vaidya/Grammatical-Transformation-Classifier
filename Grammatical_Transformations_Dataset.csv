@@ -1,0 +1,205 @@
+Original Sentence,Transformed Sentence,Label
+He said that he had finished his work.,"He said, 'I have finished my work.'",Indirect to Direct Speech
+She said that she could cook well.,"She said, 'I can cook well.'",Indirect to Direct Speech
+The cat was chased by the dog.,The dog chased the cat.,Passive to Active
+We are watching a movie.,A movie is being watched by us.,Active to Passive
+The scientist discovered a new planet.,A new planet was discovered by the scientist.,Active to Passive
+She said that she was tired.,"She said, 'I am tired.'",Indirect to Direct Speech
+The company is launching a new product.,A new product is being launched by the company.,Active to Passive
+The movie was not boring.,The movie was interesting.,Negative to Positive
+The boy said that he was playing.,"The boy said, 'I am playing.'",Indirect to Direct Speech
+The report will be approved by the manager.,The manager will approve the report.,Passive to Active
+She said that she wanted some water.,"She said, 'I want some water.'",Indirect to Direct Speech
+A movie is being watched by us.,We are watching a movie.,Passive to Active
+He is not unintelligent.,He is very intelligent.,Negative to Positive
+"He said, 'I have finished my work.'",He said that he had finished his work.,Direct to Indirect Speech
+"They said, 'We are going to the park.'",They said that they were going to the park.,Direct to Indirect Speech
+This place is not ugly.,This place is beautiful.,Negative to Positive
+He solved the problem.,The problem was solved by him.,Active to Passive
+The room will be cleaned by him.,He will clean the room.,Passive to Active
+The meal was cooked by the chef.,The chef cooked the meal.,Passive to Active
+"He said, 'I am watching TV.'",He said that he was watching TV.,Direct to Indirect Speech
+She said that she would travel the next day.,"She said, 'I will travel tomorrow.'",Indirect to Direct Speech
+The problem was solved by him.,He solved the problem.,Passive to Active
+He is not unintelligent.,He is very intelligent.,Negative to Positive
+He will clean the room.,The room will be cleaned by him.,Active to Passive
+The meal was cooked by the chef.,The chef cooked the meal.,Passive to Active
+The book is useful.,The book is not useless.,Positive to Negative
+He will clean the room.,The room will be cleaned by him.,Active to Passive
+"She said, 'I am tired.'",She said that she was tired.,Direct to Indirect Speech
+He said that he would help me.,"He said, 'I will help you.'",Indirect to Direct Speech
+He is brave.,He is not cowardly.,Positive to Negative
+She is not dishonest.,She is honest.,Negative to Positive
+"She said, 'I will travel tomorrow.'",She said that she would travel the next day.,Direct to Indirect Speech
+"They said, 'We are going to the park.'",They said that they were going to the park.,Direct to Indirect Speech
+A new planet was discovered by the scientist.,The scientist discovered a new planet.,Passive to Active
+She is happy.,She is not unhappy.,Positive to Negative
+The weather is pleasant today.,The weather is not unpleasant today.,Positive to Negative
+"She said, 'I will travel tomorrow.'",She said that she would travel the next day.,Direct to Indirect Speech
+The scientist discovered a new planet.,A new planet was discovered by the scientist.,Active to Passive
+The chef cooked the meal.,The meal was cooked by the chef.,Active to Passive
+She sang a song.,A song was sung by her.,Active to Passive
+The movie was interesting.,The movie was not boring.,Positive to Negative
+The meal was cooked by the chef.,The chef cooked the meal.,Passive to Active
+They said that they had enjoyed the party.,"They said, 'We enjoyed the party.'",Indirect to Direct Speech
+"John said, 'I like football.'",John said that he liked football.,Direct to Indirect Speech
+The dog chased the cat.,The cat was chased by the dog.,Active to Passive
+The dog chased the cat.,The cat was chased by the dog.,Active to Passive
+He said that he was reading a book.,"He said, 'I am reading a book.'",Indirect to Direct Speech
+She is not unhappy.,She is happy.,Negative to Positive
+A movie is being watched by us.,We are watching a movie.,Passive to Active
+The company is launching a new product.,A new product is being launched by the company.,Active to Passive
+They are not poor.,They are rich.,Negative to Positive
+The dog chased the cat.,The cat was chased by the dog.,Active to Passive
+He solved the problem.,The problem was solved by him.,Active to Passive
+He is not cowardly.,He is brave.,Negative to Positive
+She said that she could cook well.,"She said, 'I can cook well.'",Indirect to Direct Speech
+They are rich.,They are not poor.,Positive to Negative
+A house was built by them.,They built a house.,Passive to Active
+She is not a bad singer.,She is a good singer.,Negative to Positive
+They are rich.,They are not poor.,Positive to Negative
+"They said, 'We enjoyed the party.'",They said that they had enjoyed the party.,Direct to Indirect Speech
+A song was sung by her.,She sang a song.,Passive to Active
+She is not unhappy.,She is happy.,Negative to Positive
+"The boy said, 'I am playing.'",The boy said that he was playing.,Direct to Indirect Speech
+A new product is being launched by the company.,The company is launching a new product.,Passive to Active
+She sang a song.,A song was sung by her.,Active to Passive
+The weather is not unpleasant today.,The weather is pleasant today.,Negative to Positive
+The teacher teaches the students.,The students are taught by the teacher.,Active to Passive
+The manager will approve the report.,The report will be approved by the manager.,Active to Passive
+John said that he liked football.,"John said, 'I like football.'",Indirect to Direct Speech
+The room is not dirty.,The room is clean.,Negative to Positive
+A new planet was discovered by the scientist.,The scientist discovered a new planet.,Passive to Active
+He said that he was watching TV.,"He said, 'I am watching TV.'",Indirect to Direct Speech
+"He said, 'I will help you.'",He said that he would help me.,Direct to Indirect Speech
+They said that they had enjoyed the party.,"They said, 'We enjoyed the party.'",Indirect to Direct Speech
+The task is not difficult.,The task is easy.,Negative to Positive
+This place is not ugly.,This place is beautiful.,Negative to Positive
+The manager will approve the report.,The report will be approved by the manager.,Active to Passive
+"The boy said, 'I am playing.'",The boy said that he was playing.,Direct to Indirect Speech
+He is very intelligent.,He is not unintelligent.,Positive to Negative
+She is not unhappy.,She is happy.,Negative to Positive
+She is honest.,She is not dishonest.,Positive to Negative
+"He said, 'I am watching TV.'",He said that he was watching TV.,Direct to Indirect Speech
+He is not cowardly.,He is brave.,Negative to Positive
+They are rich.,They are not poor.,Positive to Negative
+She said that she was tired.,"She said, 'I am tired.'",Indirect to Direct Speech
+A song was sung by her.,She sang a song.,Passive to Active
+A letter is written by her.,She writes a letter.,Passive to Active
+She is not dishonest.,She is honest.,Negative to Positive
+She writes a letter.,A letter is written by her.,Active to Passive
+The report will be approved by the manager.,The manager will approve the report.,Passive to Active
+The students are taught by the teacher.,The teacher teaches the students.,Passive to Active
+She is a good singer.,She is not a bad singer.,Positive to Negative
+"She said, 'I can cook well.'",She said that she could cook well.,Direct to Indirect Speech
+He said that he was watching TV.,"He said, 'I am watching TV.'",Indirect to Direct Speech
+She said that she would travel the next day.,"She said, 'I will travel tomorrow.'",Indirect to Direct Speech
+They are not poor.,They are rich.,Negative to Positive
+They built a house.,A house was built by them.,Active to Passive
+He solved the problem.,The problem was solved by him.,Active to Passive
+We are watching a movie.,A movie is being watched by us.,Active to Passive
+They said that they were going to the park.,"They said, 'We are going to the park.'",Indirect to Direct Speech
+"He said, 'I will help you.'",He said that he would help me.,Direct to Indirect Speech
+She is happy.,She is not unhappy.,Positive to Negative
+"They said, 'We enjoyed the party.'",They said that they had enjoyed the party.,Direct to Indirect Speech
+"They said, 'We enjoyed the party.'",They said that they had enjoyed the party.,Direct to Indirect Speech
+She is happy.,She is not unhappy.,Positive to Negative
+She is a good singer.,She is not a bad singer.,Positive to Negative
+John said that he liked football.,"John said, 'I like football.'",Indirect to Direct Speech
+The movie was interesting.,The movie was not boring.,Positive to Negative
+"He said, 'I am reading a book.'",He said that he was reading a book.,Direct to Indirect Speech
+The task is not difficult.,The task is easy.,Negative to Positive
+The manager will approve the report.,The report will be approved by the manager.,Active to Passive
+The weather is pleasant today.,The weather is not unpleasant today.,Positive to Negative
+The chef cooked the meal.,The meal was cooked by the chef.,Active to Passive
+He said that he was reading a book.,"He said, 'I am reading a book.'",Indirect to Direct Speech
+She sang a song.,A song was sung by her.,Active to Passive
+The room is clean.,The room is not dirty.,Positive to Negative
+They built a house.,A house was built by them.,Active to Passive
+He is very intelligent.,He is not unintelligent.,Positive to Negative
+"She said, 'I want some water.'",She said that she wanted some water.,Direct to Indirect Speech
+The room is clean.,The room is not dirty.,Positive to Negative
+The weather is pleasant today.,The weather is not unpleasant today.,Positive to Negative
+She is honest.,She is not dishonest.,Positive to Negative
+She writes a letter.,A letter is written by her.,Active to Passive
+The room is not dirty.,The room is clean.,Negative to Positive
+"She said, 'I am tired.'",She said that she was tired.,Direct to Indirect Speech
+He said that he was watching TV.,"He said, 'I am watching TV.'",Indirect to Direct Speech
+He said that he had finished his work.,"He said, 'I have finished my work.'",Indirect to Direct Speech
+The problem was solved by him.,He solved the problem.,Passive to Active
+He is not unintelligent.,He is very intelligent.,Negative to Positive
+The movie was interesting.,The movie was not boring.,Positive to Negative
+We are watching a movie.,A movie is being watched by us.,Active to Passive
+She said that she could cook well.,"She said, 'I can cook well.'",Indirect to Direct Speech
+He said that he was reading a book.,"He said, 'I am reading a book.'",Indirect to Direct Speech
+They said that they were going to the park.,"They said, 'We are going to the park.'",Indirect to Direct Speech
+This place is not ugly.,This place is beautiful.,Negative to Positive
+She is a good singer.,She is not a bad singer.,Positive to Negative
+"John said, 'I like football.'",John said that he liked football.,Direct to Indirect Speech
+The cat was chased by the dog.,The dog chased the cat.,Passive to Active
+She said that she wanted some water.,"She said, 'I want some water.'",Indirect to Direct Speech
+John said that he liked football.,"John said, 'I like football.'",Indirect to Direct Speech
+She said that she would travel the next day.,"She said, 'I will travel tomorrow.'",Indirect to Direct Speech
+The room is not dirty.,The room is clean.,Negative to Positive
+The students are taught by the teacher.,The teacher teaches the students.,Passive to Active
+She is honest.,She is not dishonest.,Positive to Negative
+The task is easy.,The task is not difficult.,Positive to Negative
+She said that she was tired.,"She said, 'I am tired.'",Indirect to Direct Speech
+A house was built by them.,They built a house.,Passive to Active
+"He said, 'I have finished my work.'",He said that he had finished his work.,Direct to Indirect Speech
+The task is easy.,The task is not difficult.,Positive to Negative
+The room will be cleaned by him.,He will clean the room.,Passive to Active
+"John said, 'I like football.'",John said that he liked football.,Direct to Indirect Speech
+A movie is being watched by us.,We are watching a movie.,Passive to Active
+They are not poor.,They are rich.,Negative to Positive
+She writes a letter.,A letter is written by her.,Active to Passive
+The task is not difficult.,The task is easy.,Negative to Positive
+The movie was not boring.,The movie was interesting.,Negative to Positive
+"He said, 'I have finished my work.'",He said that he had finished his work.,Direct to Indirect Speech
+A letter is written by her.,She writes a letter.,Passive to Active
+The book is not useless.,The book is useful.,Negative to Positive
+A new product is being launched by the company.,The company is launching a new product.,Passive to Active
+The book is not useless.,The book is useful.,Negative to Positive
+The movie was not boring.,The movie was interesting.,Negative to Positive
+The chef cooked the meal.,The meal was cooked by the chef.,Active to Passive
+This place is beautiful.,This place is not ugly.,Positive to Negative
+"He said, 'I am reading a book.'",He said that he was reading a book.,Direct to Indirect Speech
+"The boy said, 'I am playing.'",The boy said that he was playing.,Direct to Indirect Speech
+The cat was chased by the dog.,The dog chased the cat.,Passive to Active
+He said that he would help me.,"He said, 'I will help you.'",Indirect to Direct Speech
+They built a house.,A house was built by them.,Active to Passive
+The weather is not unpleasant today.,The weather is pleasant today.,Negative to Positive
+"He said, 'I will help you.'",He said that he would help me.,Direct to Indirect Speech
+"They said, 'We are going to the park.'",They said that they were going to the park.,Direct to Indirect Speech
+The problem was solved by him.,He solved the problem.,Passive to Active
+This place is beautiful.,This place is not ugly.,Positive to Negative
+The teacher teaches the students.,The students are taught by the teacher.,Active to Passive
+The book is useful.,The book is not useless.,Positive to Negative
+They said that they had enjoyed the party.,"They said, 'We enjoyed the party.'",Indirect to Direct Speech
+The boy said that he was playing.,"The boy said, 'I am playing.'",Indirect to Direct Speech
+The book is useful.,The book is not useless.,Positive to Negative
+He is brave.,He is not cowardly.,Positive to Negative
+The boy said that he was playing.,"The boy said, 'I am playing.'",Indirect to Direct Speech
+The report will be approved by the manager.,The manager will approve the report.,Passive to Active
+A letter is written by her.,She writes a letter.,Passive to Active
+The teacher teaches the students.,The students are taught by the teacher.,Active to Passive
+A song was sung by her.,She sang a song.,Passive to Active
+He is brave.,He is not cowardly.,Positive to Negative
+He is not cowardly.,He is brave.,Negative to Positive
+This place is beautiful.,This place is not ugly.,Positive to Negative
+The room will be cleaned by him.,He will clean the room.,Passive to Active
+A new product is being launched by the company.,The company is launching a new product.,Passive to Active
+They said that they were going to the park.,"They said, 'We are going to the park.'",Indirect to Direct Speech
+"She said, 'I want some water.'",She said that she wanted some water.,Direct to Indirect Speech
+He said that he had finished his work.,"He said, 'I have finished my work.'",Indirect to Direct Speech
+"He said, 'I am watching TV.'",He said that he was watching TV.,Direct to Indirect Speech
+A house was built by them.,They built a house.,Passive to Active
+The book is not useless.,The book is useful.,Negative to Positive
+"She said, 'I can cook well.'",She said that she could cook well.,Direct to Indirect Speech
+"She said, 'I want some water.'",She said that she wanted some water.,Direct to Indirect Speech
+She is not a bad singer.,She is a good singer.,Negative to Positive
+The task is easy.,The task is not difficult.,Positive to Negative
+"She said, 'I am tired.'",She said that she was tired.,Direct to Indirect Speech
+"She said, 'I can cook well.'",She said that she could cook well.,Direct to Indirect Speech
+The weather is not unpleasant today.,The weather is pleasant today.,Negative to Positive
+He will clean the room.,The room will be cleaned by him.,Active to Passive
